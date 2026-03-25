@@ -27,7 +27,8 @@
       "Bash(cp /tmp/gh/bin/gh ~/bin/gh)",
       "Bash(chmod +x ~/bin/gh)",
       "Bash(~/bin/gh --version)",
-      "Bash(~/bin/gh auth:*)"
+      "Bash(~/bin/gh auth:*)",
+      "Bash(~/bin/gh repo:*)"
     ]
   }
 }
