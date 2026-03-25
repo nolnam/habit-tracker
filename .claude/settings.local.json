@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(export PATH=\"/opt/homebrew/bin:/usr/local/bin:$HOME/.nvm/versions/node/*/bin:$PATH\")",
+      "Bash(curl -fsSL https://nodejs.org/dist/v22.14.0/node-v22.14.0-darwin-arm64.tar.gz -o /tmp/node.tar.gz)",
+      "Bash(sudo mkdir:*)",
+      "Bash(sudo tar:*)",
+      "Bash(mkdir -p ~/nodejs)",
+      "Bash(tar -xzf /tmp/node.tar.gz -C ~/nodejs)",
+      "Bash(export PATH=\"$HOME/nodejs/node-v22.14.0-darwin-arm64/bin:$PATH\")",
+      "Bash(npm --version)",
+      "Bash(npx create-vite@latest . --template react-ts)",
+      "Read(//private/tmp/**)",
+      "Bash(rm -rf habit-init)",
+      "Bash(npx --yes create-vite@latest habit-init --template react-ts)",
+      "Bash(cp:*)",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npm run:*)",
+      "Bash(git config:*)",
+      "Bash(gh auth:*)",
+      "Bash(xcode-select:*)",
+      "Bash(git:*)",
+      "Bash(curl -fsSL https://github.com/cli/cli/releases/download/v2.67.0/gh_2.67.0_macOS_arm64.zip -o /tmp/gh.zip)",
+      "Bash(unzip -o /tmp/gh.zip -d /tmp/gh)",
+      "Bash(cp /tmp/gh/bin/gh ~/bin/gh)",
+      "Bash(chmod +x ~/bin/gh)",
+      "Bash(~/bin/gh --version)",
+      "Bash(~/bin/gh auth:*)"
+    ]
+  }
+}
